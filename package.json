@@ -44,7 +44,7 @@
     "fastify": "^5.12.1",
     "ioredis": "^5.3.2",
     "memcache-client": "^0.10.1",
-    "node-fetch": "^2.6.1",
+    "node-fetch": "^2.6.7",
     "promise.allsettled": "^1.0.4",
     "uuid": "^14.0.0"
   },
